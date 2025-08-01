@@ -13,4 +13,8 @@ class Booking {
 	public function getBookings() {
 		return $this->getBookingModel()->getBookings();
 	}
+
+    public function addBooking($booking) {
+        return $this->getBookingModel()->addBooking($booking);
+    }
 }

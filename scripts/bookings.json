@@ -12,5 +12,12 @@
         "price": 100,
         "checkindate": "2021-08-05 15:00:00",
         "checkoutdate": "2021-08-08 15:00:00"
+    },
+    {
+        "clientid": 2,
+        "price": 360,
+        "checkindate": "2025-08-05 12:00:00",
+        "checkoutdate": "2025-08-08 12:00:00",
+        "id": 3
     }
 ]

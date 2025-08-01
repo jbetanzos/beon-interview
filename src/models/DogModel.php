@@ -17,4 +17,14 @@ class DogModel {
 	public function getDogs() {
 		return $this->dogData;
 	}
+
+    public function getDogsByClientId(int $clientId) {
+        $dogs = [];
+        foreach ($this->dogData as $dog) {
+            if (intval($dog['clientid']) == $clientId) {
+                $dogs[] = $dog;
+            }
+        }
+        return $dogs;
+    }
 }
